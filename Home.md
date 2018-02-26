@@ -1,0 +1,33 @@
+### App name
+TranquiliTea
+
+### Team
+* Christina Cuneo
+* Rachel Lau
+* Ashley Vargas
+* Karina Vargas
+
+### Description
+
+### Idea Proposal
+* http://bit.ly/2FvxkJJ
+
+### Calendar
+
+### Product Backlog
+
+### Architecture & Design
+
+### Content
+
+### Sprint 1
+
+### Sprint 2
+
+### Sprint 3
+
+### Process description
+
+### Communications
+
+### Tools
