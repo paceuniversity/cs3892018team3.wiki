@@ -29,6 +29,9 @@ TranquiliTea
 ### Process description
 
 ### Communications
+* Slack
+* Google Drive chat
+* Text group chat
 
 ### Tools
 * Github
