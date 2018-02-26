@@ -8,6 +8,7 @@ TranquiliTea
 * Karina Vargas
 
 ### Description
+* A game where the player start with a few base ingredients that you can mix to create teas, but only some combinations work. When they combine an accurate brew it gets added to a recipe book. After adding a certain number (or certain specific) items to the stored recipes, new ingredients can be unlocked to make even more teas.
 
 ### Idea Proposal
 * http://bit.ly/2FvxkJJ
