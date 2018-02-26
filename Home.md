@@ -41,3 +41,4 @@ TranquiliTea
 * Game Maker Studio
 * Paint Tool Sai
 * Photoshop
+* Slack
