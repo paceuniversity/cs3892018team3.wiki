@@ -31,6 +31,8 @@ TranquiliTea
 ### Communications
 
 ### Tools
+* Github
+* Google Drive
 * Game Maker Studio
 * Paint Tool Sai
 * Photoshop
