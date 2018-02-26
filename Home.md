@@ -2,10 +2,10 @@
 TranquiliTea
 
 ### Team
-* Christina Cuneo
-* Rachel Lau
-* Ashley Vargas
-* Karina Vargas
+* Christina Cuneo - cc63541n@pace.edu -
+* Rachel Lau - rl06925n@pace.edu -
+* Ashley Vargas - av11344n@pace.edu -
+* Karina Vargas - kv73396n@pace.edu -
 
 ### Description
 * A game where the player start with a few base ingredients that you can mix to create teas, but only some combinations work. When they combine an accurate brew it gets added to a recipe book. After adding a certain number (or certain specific) items to the stored recipes, new ingredients can be unlocked to make even more teas.
