@@ -32,3 +32,5 @@ TranquiliTea
 
 ### Tools
 * Game Maker Studio
+* Paint Tool Sai
+* Photoshop
