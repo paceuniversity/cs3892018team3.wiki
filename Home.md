@@ -3,7 +3,7 @@ TranquiliTea
 
 ### Team
 * Christina Cuneo - cc63541n@pace.edu - Content Manager, Developer, Tester
-* Rachel Lau - rl06925n@pace.edu - Developer, Tester
+* Rachel Lau - rl06925n@pace.edu - Scrum Master, Developer, Tester
 * Ashley Vargas - av11344n@pace.edu - Leader, Developer, Tester
 * Karina Vargas - kv73396n@pace.edu - Product Owner, Developer, Tester
 
