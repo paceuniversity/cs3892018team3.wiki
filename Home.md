@@ -4,7 +4,7 @@ TranquiliTea
 ### Team
 * Christina Cuneo - cc63541n@pace.edu -
 * Rachel Lau - rl06925n@pace.edu -
-* Ashley Vargas - av11344n@pace.edu -
+* Ashley Vargas - av11344n@pace.edu - Leader
 * Karina Vargas - kv73396n@pace.edu -
 
 ### Description
@@ -14,7 +14,7 @@ TranquiliTea
 * http://bit.ly/2FvxkJJ
 
 ### Calendar
-* http://bit.ly/2HLhZW5
+* http://bit.ly/2CNejiP
 
 ### Product Backlog
 
@@ -38,7 +38,7 @@ TranquiliTea
 ### Tools
 * Github
 * Google Drive
-* Game Maker Studio
+* [Game Maker Studio 1.4](https://www.yoyogames.com/gamemaker) 
 * Paint Tool Sai
 * Photoshop
 * Slack
