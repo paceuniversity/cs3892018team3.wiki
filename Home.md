@@ -35,6 +35,7 @@ TranquiliTea
 * Slack
 * Google Drive chat
 * Text group chat
+* Face to Face
 
 ### Tools
 * Github
