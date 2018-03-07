@@ -19,7 +19,7 @@ TranquiliTea
 ### Product Backlog
 * [Backlog](https://docs.google.com/spreadsheets/d/1k3cPKnb2SGDUi98AQ2sYzeX-Fdcwq8b-ROg_XuAfVMM/edit?usp=sharing)
 * [User Story Exercise](https://docs.google.com/document/d/1tJFeri4XvZbW8kVaoAk125WniNuEqq6ODajKj9qfu1k/edit?usp=sharing)
-* [Backlog Validation](https://docs.google.com/document/d/1-0pckkgpY2tMTIuBg5LCd8nH1bvwCMoe-HtYM7gPcSY/edit)
+* [Backlog Validation](https://docs.google.com/document/d/1-0pckkgpY2tMTIuBg5LCd8nH1bvwCMoe-HtYM7gPcSY/edit?usp=sharing)
 
 ### Architecture & Design
 
