@@ -31,7 +31,7 @@ TranquiliTea
 * US11 - Game Interactions - Rachel, Christina, Ashley, Karina - 6hrs
 * US16 - Buttons - Ashley, Someone else - 4hrs
 * Learn GameMaker - Rachel, Christina - 4hrs
-* Research Teas - Rachel,Christina, Ashley, Karina - 2hrs
+* Research Teas - Rachel, Christina, Ashley, Karina - 2hrs
 
 ### Sprint 2
 
