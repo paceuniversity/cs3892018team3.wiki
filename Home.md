@@ -26,12 +26,12 @@ TranquiliTea
 ### Content
 
 ### Sprint 1
-* US2 - Start Screen - 
-* US4 - BG Screens - 
-* US11 - Game Interactions - Rachel Christina, Ashley, Karina - 6hrs
-* US16 - Buttons - 
+* US2 - Start Screen - Rachel, Christina, Ashley, Karina - 5hrs
+* US4 - BG Screens - Karina, Ashley - 6hrs
+* US11 - Game Interactions - Rachel, Christina, Ashley, Karina - 6hrs
+* US16 - Buttons - Ashley, Someone else - 4hrs
 * Learn GameMaker - Rachel, Christina - 4hrs
-* Research Teas
+* Research Teas - Rachel,Christina, Ashley, Karina - 2hrs
 
 ### Sprint 2
 
