@@ -30,7 +30,7 @@ TranquiliTea
 * US4 - BG Screens - Karina, Ashley - 8hrs
 * US11 - Game Interactions - Rachel, Christina, Ashley, Karina - 6hrs
 * US16 - Buttons - Ashley, Someone else - 4hrs
-* Learn GameMaker - Rachel, Christina - 4hrs
+* Learn/Review GameMaker - Rachel, Christina, Ashley, Karina - 4hrs
 * Research Teas - Rachel, Christina, Ashley, Karina - 2hrs
 
 ### Sprint 2
