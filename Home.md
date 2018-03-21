@@ -26,6 +26,11 @@ TranquiliTea
 ### Content
 
 ### Sprint 1
+* US2 - Start Screen - 
+* US4 - BG Screens - 
+* US11 - Game Interactions - Rachel Christina, Ashley, Karina - 6hrs
+* US16 - Buttons - 
+* Learn GameMaker - Rachel, Christina - 4hrs
 
 ### Sprint 2
 
