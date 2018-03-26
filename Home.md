@@ -32,6 +32,10 @@ TranquiliTea
 * US16 - Buttons - Ashley, Someone else - 4hrs
 * Learn/Review GameMaker - Rachel, Christina, Ashley, Karina - 4hrs
 * Research Teas - Rachel, Christina, Ashley, Karina - 2hrs
+* [Ashley Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-1-Scrum-Meetings---Ashley)
+* [Karina Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-1-Scrum-Meetings-Karina)
+* [Rachel Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-1-Scrum-Meetings---Rachel)
+* [Christina Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-1-Scrum-Meetings---Christina)
 
 ### Sprint 2
 
