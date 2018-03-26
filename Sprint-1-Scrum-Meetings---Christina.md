@@ -1,1 +1,11 @@
 3/26/18
+
+**What have I accomplished?**
+* Researched teas and related plants
+* Did some relevant practice drawings/paintings of plants.
+* Tea Kettle Sketches
+* Logo Sketches
+* Downloaded GameMaker 2.0 on mac and GameMaker 1.4 on windows
+
+**What is hindering me?**
+* GM2.0 is working, but is not compatible with the others; meanwhile GM1.4 is not working
