@@ -1,4 +1,4 @@
-# 3/26/18 - Scrum meeting 1
+###  3/26/18 - Scrum meeting 1
 What I accomplished:
 * I set up Game Maker to export and test Android games. This included downloading all the SDKs and NDKs.
 
