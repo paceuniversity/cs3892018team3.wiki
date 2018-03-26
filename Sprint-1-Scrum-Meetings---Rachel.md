@@ -1,5 +1,6 @@
 # 3/26/18
 
+
 ## **1.	What did I accomplish yesterday?**
 ### What I accomplished yesterday is a download of GameMaker for our app, as well as a brief idea what the app's logo should look like.
 ## **2.	What will I do today?**
