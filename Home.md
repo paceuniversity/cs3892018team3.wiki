@@ -26,12 +26,18 @@ TranquiliTea
 ### Content
 
 ### Sprint 1
+
+## Spring Goal
+
 * US2 - Start Screen - Rachel, Christina, Ashley, Karina - 5hrs
 * US4 - BG Screens - Karina, Ashley - 8hrs
 * US11 - Game Interactions - Rachel, Christina, Ashley, Karina - 6hrs
 * US16 - Buttons - Ashley, Someone else - 4hrs
 * Learn/Review GameMaker - Rachel, Christina, Ashley, Karina - 4hrs
 * Research Teas - Rachel, Christina, Ashley, Karina - 2hrs
+
+## Scrums
+
 * [Ashley Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-1-Scrum-Meetings---Ashley)
 * [Karina Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-1-Scrum-Meetings-Karina)
 * [Rachel Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-1-Scrum-Meetings---Rachel)
