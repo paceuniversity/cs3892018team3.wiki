@@ -10,3 +10,13 @@ What will I do:
 Obstacles
 * I think we're having some trouble communicating so we'll have to meet up in person eventually.
 
+***
+
+### 3/28/18
+What I accomplished:
+
+
+What will I do:
+
+
+Obstacles:
