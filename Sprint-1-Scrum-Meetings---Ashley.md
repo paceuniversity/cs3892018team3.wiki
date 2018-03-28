@@ -12,7 +12,7 @@ Obstacles
 
 ***
 
-### 3/28/18
+### 3/28/18 - Scrum Meeting 2
 What I accomplished:
 
 
