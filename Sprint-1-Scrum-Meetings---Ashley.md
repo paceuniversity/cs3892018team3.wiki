@@ -14,9 +14,12 @@ Obstacles
 
 ### 3/28/18 - Scrum Meeting 2
 What I accomplished:
-
+* I changed the app aspect ratio to fit a whole phone screen and added some test buttons.
 
 What will I do:
-
+* Draw the backgrounds
+* Find 3 teas and the ingredients
+* Apply the backgrounds to the app
 
 Obstacles:
+* Some members are still having trouble working out Game Maker so that needs to be worked out. 
