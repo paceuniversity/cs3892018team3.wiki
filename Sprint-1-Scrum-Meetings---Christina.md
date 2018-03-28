@@ -1,3 +1,18 @@
+### 03/28/2018
+
+**What have I accomplished?**
+* I continued to research teas and found a book that appears to be a good resource. (_The Ultimate Guide To Chinese Tea_, Bret Hirsch)
+* Bought a dedicated notebook for brainstorming, plant drawings, et cetera
+
+**What is hindering me?**
+* Tuesdays are very busy days for me, so I was unable to put much time into my work.
+
+**What will I do until the next Scum**
+* Create a new gamemaker account to hopefully circumvent licensing issues.
+* Practice working with GameMaker
+* Research and choose three teas to include in the game.
+*
+
 ### 3/26/18
 
 **What have I accomplished?**
@@ -12,7 +27,9 @@
 * I mistakenly thought I had already joined the class github, this type of oversight is not indicative of good things to come, but hopefully I will not make similar mistakes in the future.
 
 
-**What will I do today?**
+**What will I do until the next meeting?**
 * Continue to troubleshoot GameMake licensure
 * Continue to research teas
 * Draw/Paint at least one plant 
+
+
