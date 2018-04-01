@@ -1,6 +1,6 @@
 
 
-# 3/27/18
+# 3/28/18
 ## **1.	What did I accomplish yesterday?**
 ### What I accomplished yesterday is that I have an idea what the app should look like, and some part of the logo by digitally editing pictures from online. 
 ## **2.	What will I do today?**
