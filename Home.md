@@ -60,5 +60,6 @@ TranquiliTea
 * Google Drive
 * [Game Maker Studio 1.4](https://www.yoyogames.com/gamemaker) 
 * Paint Tool Sai
-* Photoshop
+* Adobe Photoshop
+* Adobe Illustrator 
 * Slack
