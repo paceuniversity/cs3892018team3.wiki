@@ -6,10 +6,14 @@ What I accomplished:
 What I will do:
 * Finish the backgrounds
 * Finish the buttons
+* Work on demo
 
 Obstacles:
 * I'm having trouble animating some parts of the title screen
 * Having trouble figuring out what to upload to GitHub
+
+***
+
 
 ### 3/28/18 - Scrum Meeting 2
 What I accomplished:
