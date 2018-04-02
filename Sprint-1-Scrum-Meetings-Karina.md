@@ -1,3 +1,13 @@
+4/2/18
+What did I accomplish since last Scrum?
+* Worked on actual backgrounds for the game.
+
+What will I do for next Scrum?
+* Finish backgrounds.
+
+What obstacles did I encounter?
+* No obstacles.
+
 3/28/18
 What did I accomplish yesterday?
 * Made first draft of backgrounds and logo based off plans by other members.
