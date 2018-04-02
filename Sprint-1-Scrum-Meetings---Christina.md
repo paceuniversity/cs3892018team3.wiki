@@ -1,3 +1,19 @@
+### 04/02/2018
+
+**What have I accomplished?**
+* Successfully installed/licensed GM1.4
+* Two versions of a rough draft of an icon
+* Continued to research teas.
+
+**What is hindering me?**
+* Didn't have time to practice GameMaker after successful install.
+* General time and task management. 
+* * eg. I continued to read about teas but forgot to definitively select three. 
+
+**What will I do until the next Scum**
+*_Actually_ choose three teas.
+* GameMaker practice
+
 ### 03/28/2018
 
 **What have I accomplished?**
