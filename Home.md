@@ -1,6 +1,6 @@
 ### App name
 TranquiliTea
-
+![TranquiliTea](https://orig00.deviantart.net/2f9c/f/2018/087/3/b/tranquiliteogo_by_chitchatcafe-dc77k2g.png)
 ### Team
 * Christina Cuneo - cc63541n@pace.edu - Content Manager, Developer, Tester
 * Rachel Lau - rl06925n@pace.edu - Scrum Master, Developer, Tester
