@@ -1,4 +1,10 @@
-
+# 4/2/18
+## **1.	What did I accomplish yesterday?**
+### What I accomplished yesterday is that I have a better idea what the app should look like and have a few of the basic parts of the apps down. 
+## **2.	What will I do today?**
+### What I will do today is figure out how we are presenting the app on Wednesday.  
+## **3.	What obstacles are impeding my progress?**
+### The obstacles that are impeding my process is again, being a MacUser, and my lack of knowledge of GameMaker, although I will still learn how to use it. 
 
 # 3/28/18
 ## **1.	What did I accomplish yesterday?**
