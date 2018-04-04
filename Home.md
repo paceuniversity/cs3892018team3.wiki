@@ -78,6 +78,9 @@ TranquiliTea
 #### Video
 * [Sprint 1 Video](https://drive.google.com/file/d/1146cNw2Xv_Hgh-1UW0ZpIlPBsr8QRBos/view?usp=sharing)
 
+#### Retrospective
+* [Sprint 1 Retrospective] (https://docs.google.com/document/d/1tvLcvB7PGZpDvANIXlQBPSl6B6znm7Ra_JMNtPlRES8/edit?usp=sharing)
+
 ***
 
 
