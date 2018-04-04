@@ -110,10 +110,10 @@ TranquiliTea
 
 
 ### Tools
-* Github
-* Google Drive
+* [GitHub](https://github.com)
+* [Google Drive](https://www.google.com/intl/en/drive/)
 * [Game Maker Studio 1.4](https://www.yoyogames.com/gamemaker) 
-* Paint Tool Sai
-* Adobe Photoshop
-* Adobe Illustrator 
-* Slack
+* [Paint Tool Sai](http://systemax.jp/en/sai/)
+* [Adobe Photoshop](https://www.adobe.com/products/photoshop.html)
+* [Adobe Illustrator](https://www.adobe.com/products/illustrator.html)
+* [Slack](https://slack.com/)
