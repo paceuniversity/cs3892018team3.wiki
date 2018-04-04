@@ -43,6 +43,9 @@ TranquiliTea
 * [Rachel Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-1-Scrum-Meetings---Rachel)
 * [Christina Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-1-Scrum-Meetings---Christina)
 
+#### APK download
+* [Sprint 1 APK](https://www.dropbox.com/s/ha7dfcyk6rb226o/TranquiliTea.apk?dl=0)
+
 ### Sprint 2
 
 ### Sprint 3
