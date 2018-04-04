@@ -90,6 +90,7 @@ TranquiliTea
 
 * Finish US4 - BG Screens - Ashley - 3 hours
 * US5 - Ingredient/Tea Sprites - Ashley, Karina, Christina, Rachel - 2 hours each
+* US11 - Game interactions(Tapping mini-game) - Ashley, Karina - 6 hours 
 * Finish US16 - Buttons - Ashley - 4 hours
 * US18 - Item name- Christina - 4 hours
 * US19 - Mascot - Karina - 5 hours
