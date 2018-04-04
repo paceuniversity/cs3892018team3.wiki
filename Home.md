@@ -92,6 +92,8 @@ TranquiliTea
 * US5
 * Finish US16
 * US18
+* US19
+* Learn Game Maker
 
 
 
