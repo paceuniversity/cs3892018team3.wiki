@@ -88,12 +88,12 @@ TranquiliTea
 
 #### Sprint Goal
 
-* Finish US4
-* US5
-* Finish US16
-* US18
-* US19
-* Learn Game Maker
+* Finish US4 - BG Screens - Ashley - 3 hours
+* US5 - Ingredient/Tea Sprites - Ashley, Karina, Christina, Rachel - 2 hours each
+* Finish US16 - Buttons - Ashley - 4 hours
+* US18 - Item name- Christina - 4 hours
+* US19 - Mascot - Karina - 5 hours
+* Learn Game Maker - Christina, Rachel - 5 hours
 
 
 
