@@ -87,8 +87,10 @@ TranquiliTea
 ### Sprint 2
 
 #### Sprint Goal
+
+* Finish US4
 * US5
-* US16
+* Finish US16
 * US18
 
 
