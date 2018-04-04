@@ -1,29 +1,58 @@
 ### App name
 TranquiliTea
 ![TranquiliTea](https://orig00.deviantart.net/2f9c/f/2018/087/3/b/tranquiliteogo_by_chitchatcafe-dc77k2g.png)
+
+***
+
 ### Team
 * Christina Cuneo - cc63541n@pace.edu - Content Manager, Developer, Tester
 * Rachel Lau - rl06925n@pace.edu - Scrum Master, Developer, Tester
 * Ashley Vargas - av11344n@pace.edu - Leader, Developer, Tester
 * Karina Vargas - kv73396n@pace.edu - Product Owner, Developer, Tester
 
+***
+
+
 ### Description
 * A game where the player start with a few base ingredients that you can mix to create teas, but only some combinations work. When they combine an accurate brew it gets added to a recipe book. After adding a certain number (or certain specific) items to the stored recipes, new ingredients can be unlocked to make even more teas.
+
+
+***
+
 
 ### Idea Proposal
 * http://bit.ly/2FvxkJJ
 
+
+***
+
 ### Calendar
 * http://bit.ly/2CNejiP
+
+
+***
+
 
 ### Product Backlog
 * [Backlog](https://docs.google.com/spreadsheets/d/1k3cPKnb2SGDUi98AQ2sYzeX-Fdcwq8b-ROg_XuAfVMM/edit?usp=sharing)
 * [User Story Exercise](https://docs.google.com/document/d/1tJFeri4XvZbW8kVaoAk125WniNuEqq6ODajKj9qfu1k/edit?usp=sharing)
 * [Backlog Validation](https://docs.google.com/document/d/1-0pckkgpY2tMTIuBg5LCd8nH1bvwCMoe-HtYM7gPcSY/edit?usp=sharing)
 
+
+***
+
+
 ### Architecture & Design
 
+
+***
+
+
 ### Content
+
+
+***
+
 
 ### Sprint 1
 
@@ -46,17 +75,39 @@ TranquiliTea
 #### APK download
 * [Sprint 1 APK](https://www.dropbox.com/s/ha7dfcyk6rb226o/TranquiliTea.apk?dl=0)
 
+#### Video
+* [Sprint 1 Video](https://drive.google.com/file/d/1146cNw2Xv_Hgh-1UW0ZpIlPBsr8QRBos/view?usp=sharing)
+
+***
+
+
 ### Sprint 2
+
+
+***
+
 
 ### Sprint 3
 
+
+***
+
+
 ### Process description
+
+
+***
+
 
 ### Communications
 * Slack
 * Google Drive chat
 * Text group chat
 * Face to Face
+
+
+***
+
 
 ### Tools
 * Github
