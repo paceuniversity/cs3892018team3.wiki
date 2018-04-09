@@ -1,4 +1,4 @@
-# 4/2/18
+# 4/9/18
 ## **1.	What did I accomplish yesterday?**
 ### What I accomplished yesterday is that I have created a better list for what to for what ingredients that will be put in the app. 
 ## **2.	What will I do today?**
