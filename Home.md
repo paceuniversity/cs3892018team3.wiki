@@ -96,6 +96,12 @@ TranquiliTea
 * US19 - Mascot - Karina - 5 hours
 * Learn Game Maker - Christina, Rachel - 5 hours
 
+#### Scrums
+* [Ashley Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-2-Scrum-Meetings-Ashley)
+* [Karina Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-2-Scrum-Meetings-Karina)
+* [Christina Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-2-Scrum-Meetings-Christina)
+* [Rachel Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-2-Scrum-Meetings-Rachel)
+
 
 
 ***
