@@ -10,4 +10,4 @@ What I will do:
 
 Obstacles:
 * I'm having trouble making the buttons look nice
-* Honestly, I've been a little stressed with the project so I have to calm down and work clearly.
+* Honestly, I've been a little stressed with the project so I have to take a deep breath
