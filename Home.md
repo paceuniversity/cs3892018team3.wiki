@@ -118,6 +118,10 @@ TranquiliTea
 
 ***
 
+### Grading Criteria 
+* [Rubric](https://docs.google.com/spreadsheets/d/1x1rFhvJpKouI1RPuCgYKBFpQcBQ0XbQ9qagwk03nO2I/edit?usp=sharing)
+
+***
 
 ### Communications
 * Slack
