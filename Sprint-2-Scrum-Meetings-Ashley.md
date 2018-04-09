@@ -1,6 +1,6 @@
-4/9/18 - Scrum Meeting 1
-What I accomplished:
+### 4/9/18 - Scrum Meeting 1
 
+What I accomplished:
 * Worked on the menu box
 * Made buttons for the menu
 
