@@ -1,4 +1,4 @@
-.### 04/09/2018
+### 04/09/2018
 
 **What have I accomplished?**
 * Started getting the hang of game maker.
