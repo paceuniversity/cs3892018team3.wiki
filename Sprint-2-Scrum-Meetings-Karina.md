@@ -1,3 +1,13 @@
+4/11/2018
+What did I accomplish since last Scrum?
+* Rendered Mascot digitally, preparing for game implementation.
+
+What will I do for next Scrum?
+* Completely prepare Mascot for game implementation as well as other assets.
+
+Any obstacles?
+* No obstacles.
+
 4/9/2018
 What did I accomplish since last Scrum?
 * Made basic sketches for the Mascot and her expressions.
