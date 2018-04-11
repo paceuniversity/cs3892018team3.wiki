@@ -1,3 +1,18 @@
+### 04/11/2018
+**What have I accomplished?**
+* Some brainstorming
+
+**What is hindering me?**
+* I started a new class and I no longer have free time between Monday 13:00 and Wednesday 21:45 except to sleep and feed myself.
+
+**What will I do until the next Scum**  
+* More GameMaker practice, this will be an ongoing goal.
+* Try to get files working.
+* Try to make button/text interaction more elegant 
+* Work on mixing 
+* Art for plants?
+* Research accessibility in GML
+
 ### 04/09/2018
 
 **What have I accomplished?**
