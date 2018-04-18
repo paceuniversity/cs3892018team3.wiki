@@ -58,12 +58,12 @@ TranquiliTea
 
 #### Spring Goal
 
-* US2 - Start Screen - Rachel, Christina, Ashley, Karina - 5hrs
-* US4 - BG Screens - Karina, Ashley - 8hrs
-* US11 - Game Interactions - Rachel, Christina, Ashley, Karina - 6hrs
-* US16 - Buttons - Ashley, Someone else - 4hrs
-* Learn/Review GameMaker - Rachel, Christina, Ashley, Karina - 4hrs
-* Research Teas - Rachel, Christina, Ashley, Karina - 2hrs
+* US2 - Start Screen - Rachel, Christina, Ashley, Karina (5hrs)
+* US4 - BG Screens - Karina, Ashley (8hrs)
+* US11 - Game Interactions - Rachel, Christina, Ashley, Karina (6hrs)
+* US16 - Buttons - Ashley, Someone else (4hrs)
+* Learn/Review GameMaker - Rachel, Christina, Ashley, Karina (4hrs)
+* Research Teas - Rachel, Christina, Ashley, Karina (2hrs)
 
 #### Scrums
 
@@ -88,13 +88,13 @@ TranquiliTea
 
 #### Sprint Goal
 
-* Finish US4 - BG Screens - Ashley - 3 hours
-* US5 - Ingredient/Tea Sprites - Ashley, Karina, Christina, Rachel - 2 hours each
-* US11 - Game interactions(Tapping mini-game) - Ashley, Karina - 6 hours 
-* Finish US16 - Buttons - Ashley - 4 hours
-* US18 - Item name- Christina - 4 hours
-* US19 - Mascot - Karina - 5 hours
-* Learn Game Maker - Christina, Rachel - 5 hours
+* Finish US4 - BG Screens - Ashley (3 hours)
+* US5 - Ingredient/Tea Sprites - Ashley, Karina, Christina, Rachel (2 hours each)
+* US11 - Game interactions(Tapping mini-game) - Ashley, Karina (6 hours) 
+* Finish US16 - Buttons - Ashley (4 hours)
+* US18 - Item name- Christina (4 hours)
+* US19 - Mascot - Karina (5 hours)
+* Learn Game Maker - Christina, Rachel (5 hours)
 
 #### Scrums
 * [Ashley Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-2-Scrum-Meetings-Ashley)
