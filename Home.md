@@ -102,6 +102,14 @@ TranquiliTea
 * [Christina Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-2-Scrum-Meetings-Christina)
 * [Rachel Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-2-Scrum-Meetings-Rachel)
 
+#### APK download
+* [Sprint 2 APK](https://drive.google.com/file/d/1V1sNy_KRYK4M9601b0sCHa-pjwX9Ayii/view?usp=sharing)
+
+#### Video
+* [Sprint 2 Video](https://drive.google.com/file/d/1NNiO-qtMiYl77wvuWgKnx0cUUEUf15dz/view?usp=sharing)
+
+#### Retrospective
+* [Sprint 2 Retrospective](https://docs.google.com/document/d/1tvLcvB7PGZpDvANIXlQBPSl6B6znm7Ra_JMNtPlRES8/edit?usp=sharing)
 
 
 ***
