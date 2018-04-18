@@ -117,6 +117,14 @@ TranquiliTea
 
 ### Sprint 3
 
+#### Sprint Goal
+* Finish US5 - Ingredients - Karina, Rachel (3 hours)
+* US6 - Recipe Book - Ashley, Karina, Christina, Rachel (6 hours)
+* US7 - Autosave - Karina (2 hours)
+* US8 - text/effect popups - Ashley, Karina, Christina, Rachel (4 hours)
+* US9 - Music - Ashley, Karina, Christina, Rachel (2 hours)
+* US13/14 - Acessibility - Ashley, Christina (5 hours)
+* US18 - Item Name - Christina (2 hours)
 
 ***
 
