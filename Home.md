@@ -103,7 +103,7 @@ TranquiliTea
 * [Rachel Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-2-Scrum-Meetings-Rachel)
 
 #### APK download
-* [Sprint 2 APK](https://drive.google.com/file/d/1V1sNy_KRYK4M9601b0sCHa-pjwX9Ayii/view?usp=sharing)
+* [Sprint 2 APK](https://drive.google.com/file/d/1V1sNy_KRYK4M9601b0sCHa-pjwX9Ayii/view?usp=sharing) (18mb)
 
 #### Video
 * [Sprint 2 Video](https://drive.google.com/file/d/1NNiO-qtMiYl77wvuWgKnx0cUUEUf15dz/view?usp=sharing)
