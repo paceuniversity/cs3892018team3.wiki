@@ -1,3 +1,10 @@
+
+### 4/16/18 - Scrum Meeting 3
+
+Absent - Sick
+
+
+***
 ### 4/11/18 - Scrum Meeting 2
 
 What I accomplished:
