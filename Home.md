@@ -109,7 +109,7 @@ TranquiliTea
 * [Sprint 2 Video](https://drive.google.com/file/d/1NNiO-qtMiYl77wvuWgKnx0cUUEUf15dz/view?usp=sharing)
 
 #### Retrospective
-* [Sprint 2 Retrospective](https://docs.google.com/document/d/1tvLcvB7PGZpDvANIXlQBPSl6B6znm7Ra_JMNtPlRES8/edit?usp=sharing)
+* [Sprint 2 Retrospective](https://docs.google.com/document/d/15PIMmz6pUgm6JyhdbrukbIpkm3Bprct7fO5x1Sq2CPg/edit?usp=sharing)
 
 
 ***
