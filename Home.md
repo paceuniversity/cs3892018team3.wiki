@@ -158,3 +158,4 @@ TranquiliTea
 * [Adobe Illustrator](https://www.adobe.com/products/illustrator.html)
 * [Slack](https://slack.com/)
 * [Leshy SFMaker](https://www.leshylabs.com/apps/sfMaker/)
+* [Text to Speech](http://www.fromtexttospeech.com/)
