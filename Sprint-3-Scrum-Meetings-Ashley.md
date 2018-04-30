@@ -7,6 +7,7 @@ What I accomplished:
 * Researched more teas and ingredients
 
 What I will do:
+
 *Fix little bugs on the ingredients
 *Add the instruction screens
 *Add final ingredients
