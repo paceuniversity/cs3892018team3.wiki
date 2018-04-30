@@ -1,3 +1,16 @@
+### 04/30/2018
+**What have I accomplished?**
+* Worked on name display for images
+* drafted poster
+
+**What is hindering me?**
+* Time management 
+
+**What will I do until the next Scum**  
+* Work on poster
+* test print poster
+* Whatever else I can do
+
 ### 04/25/2018
 **What have I accomplished?**
 * Unfortunately nothing since Monday. Despite my night class getting canceled Tuesday night I ended up being too tired to do much of anything.
