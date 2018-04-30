@@ -7,12 +7,11 @@ What I accomplished:
 * Researched more teas and ingredients
 
 What I will do:
-
-*Fix little bugs on the ingredients
-*Add the instruction screens
-*Add final ingredients
-*Add final teas
-*Saving function
+* Fix little bugs on the ingredients
+* Add the instruction screens
+* Add final ingredients
+* Add final teas
+* Saving function
 
 Obstacles:
 * I have to juggle a lot of work in these coming days but I'm planning in putting a lot of focus to finish this app.
