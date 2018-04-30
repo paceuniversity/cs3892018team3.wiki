@@ -43,6 +43,7 @@ TranquiliTea
 
 
 ### Architecture & Design
+* [Architecture](https://docs.google.com/document/d/1CWdHgP5Owz5lAz1GWsjs_CAnZQX6JxBhf2FQf6vZQ74/edit?usp=sharing)
 
 
 ***
