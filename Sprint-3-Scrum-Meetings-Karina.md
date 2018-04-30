@@ -1,3 +1,16 @@
+4/30/18
+What did I accomplish since last Scrum?
+* Found background music.
+* Worked on ingredient names that pop up in game.
+* Finished tea cup that appears in recipe book.
+* Finished Mascot animation.
+
+What will I do for next time?
+* Finalize ingredients.
+
+Any obstacles?
+* Got sick with the cold.
+
 4/25/18
 What did I accomplish since last Scrum?
 * Found a different sound effect software, Leafy SFMaker. 
