@@ -1,4 +1,12 @@
 
+# 4/30/18
+## **1.	What did I accomplish yesterday?**
+### What I have accomplished is that I got the background to move through many different screens. 
+## **2.	What will I do today?**
+### What I will do today is that I will try to get the Sprint 3 PowerPoint going since I know that the group has to present. 
+## **3.	What obstacles are impeding my progress?**
+### I don't know if we are prepared for the big presentation that coming our way. 
+
 # 4/25/18
 ## **1.	What did I accomplish yesterday?**
 ### What I accomplished yesterday is that I have read over a lot of the lists that we have for ingredients, for the app itself, etc. 
