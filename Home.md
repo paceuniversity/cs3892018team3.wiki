@@ -50,7 +50,9 @@ TranquiliTea
 
 
 ### Content
-
+* [Teas](https://docs.google.com/document/d/1fn3oGTCDIHG6Of8d70t64LD8WI3DgGnADlG5CVFileQ/edit?usp=sharing)
+* [Ingredients](https://docs.google.com/document/d/1ImLGZ-x5dYrpsSdsBqbHPpYXIumSgxQ-OXsylFTHJYk/edit?usp=sharing)
+* [Artwork/Assets](https://github.com/paceuniversity/cs3892018team3/tree/master/Content)
 
 ***
 
