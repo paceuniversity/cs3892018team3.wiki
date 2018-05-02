@@ -129,8 +129,22 @@ TranquiliTea
 * US13/14 - Acessibility - Ashley, Christina (5 hours)
 * US18 - Item Name - Christina (2 hours)
 
+#### Scrums
+
+* [Ashley Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-3-Scrum-Meetings-Ashley)
+* [Karina Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-3-Scrum-Meetings-Karina)
+* [Rachel Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-3-Scrum-Meetings-Rachel)
+* [Christina Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-3-Scrum-Meetings-Christina)
+
+#### APK download
+* [Sprint 3 APK](https://www.dropbox.com/s/ha7dfcyk6rb226o/TranquiliTea.apk?dl=0)
+
+#### Video
+* [Sprint 3 Video](https://drive.google.com/file/d/1146cNw2Xv_Hgh-1UW0ZpIlPBsr8QRBos/view?usp=sharing)
+
+
 #### Retrospective
-Sprint 3 [Retrospective](https://docs.google.com/document/d/12fp48GSyDxorrFAvaPQhgYKEYBJyjsNvWQpgxlxTcPM/edit)
+* Sprint 3 [Retrospective](https://docs.google.com/document/d/12fp48GSyDxorrFAvaPQhgYKEYBJyjsNvWQpgxlxTcPM/edit)
 ***
 
 
