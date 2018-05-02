@@ -53,6 +53,7 @@ TranquiliTea
 * [Teas](https://docs.google.com/document/d/1fn3oGTCDIHG6Of8d70t64LD8WI3DgGnADlG5CVFileQ/edit?usp=sharing)
 * [Ingredients](https://docs.google.com/document/d/1ImLGZ-x5dYrpsSdsBqbHPpYXIumSgxQ-OXsylFTHJYk/edit?usp=sharing)
 * [Artwork/Assets](https://github.com/paceuniversity/cs3892018team3/tree/master/Content)
+* [Solution Guide](https://docs.google.com/document/d/1bil0fGjh9i7SRB8s_ylkeUp7433H6kgeagwld9R4UOY/edit?usp=sharing)
 
 ***
 
