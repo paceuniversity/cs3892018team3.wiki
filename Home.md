@@ -137,7 +137,7 @@ TranquiliTea
 * [Christina Scrum Meetings](https://github.com/paceuniversity/cs3892018team3/wiki/Sprint-3-Scrum-Meetings-Christina)
 
 #### APK download
-* [Sprint 3 APK](https://drive.google.com/file/d/1V1sNy_KRYK4M9601b0sCHa-pjwX9Ayii/view?usp=sharing)
+* [Sprint 3 APK](https://www.dropbox.com/s/uh41n6y90a11i17/TranquiliTea.apk?dl=0)
 
 #### Video
 * [Sprint 3 Video](https://youtu.be/Si4aYedycC0)
