@@ -55,6 +55,8 @@ TranquiliTea
 * [Artwork/Assets](https://github.com/paceuniversity/cs3892018team3/tree/master/Content)
 * [Solution Guide](https://docs.google.com/document/d/1bil0fGjh9i7SRB8s_ylkeUp7433H6kgeagwld9R4UOY/edit?usp=sharing)
 
+***
+
 ### Poster
 * [Poster](https://github.com/paceuniversity/cs3892018team3/blob/master/postera3.2bold.pdf)
 
