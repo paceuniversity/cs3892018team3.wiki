@@ -55,7 +55,7 @@ TranquiliTea
 * [Artwork/Assets](https://github.com/paceuniversity/cs3892018team3/tree/master/Content)
 * [Solution Guide](https://docs.google.com/document/d/1bil0fGjh9i7SRB8s_ylkeUp7433H6kgeagwld9R4UOY/edit?usp=sharing)
 
-###Poster
+### Poster
 * [Poster](https://github.com/paceuniversity/cs3892018team3/blob/master/postera3.2bold.pdf)
 
 
@@ -64,7 +64,7 @@ TranquiliTea
 
 ### Sprint 1
 
-#### Spring Goal
+#### Sprint Goal
 
 * US2 - Start Screen - Rachel, Christina, Ashley, Karina (5hrs)
 * US4 - BG Screens - Karina, Ashley (8hrs)
